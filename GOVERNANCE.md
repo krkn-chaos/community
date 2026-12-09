@@ -42,7 +42,7 @@ Anyone can become a contributor by participating in discussions, reporting bugs,
 
 ### Dedicated Contributor
 
-Dedicated Contributors are active contributors who have moved beyond one-off participation and are consistently engaging with the project. This is the first formal role on the contributor ladder and requires an application (see the [contribution guidelines](https://github.com/krkn-chaos/krkn/blob/main/CONTRIBUTING.md)).
+Dedicated Contributors are active contributors who have moved beyond one-off participation and are consistently engaging with the project. This is the first formal role on the contributor ladder and requires an application (see the [contribution guidelines](https://krkn-chaos.dev/docs/contribution-guidelines/)).
 
 **Responsibilities:**
 - Engage consistently with the project through PRs, reviews, and community discussions
@@ -50,7 +50,7 @@ Dedicated Contributors are active contributors who have moved beyond one-off par
 
 ### Member
 
-Members are Dedicated Contributors who have demonstrated sustained, high-quality involvement — becoming a reliable presence in reviews, discussions, and mentoring. This role recognizes community members who are on the path toward Maintainership (see the [contribution guidelines](https://github.com/krkn-chaos/krkn/blob/main/CONTRIBUTING.md)).
+Members are Dedicated Contributors who have demonstrated sustained, high-quality involvement — becoming a reliable presence in reviews, discussions, and mentoring. This role recognizes community members who are on the path toward Maintainership (see the [contribution guidelines](https://krkn-chaos.dev/docs/contribution-guidelines/)).
 
 **Responsibilities:**
 - Review pull requests for correctness, quality, and adherence to project standards
